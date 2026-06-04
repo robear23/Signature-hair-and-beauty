@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+:root {
+  --background: #0A0A0A; /* True black/dark grey */
+  --foreground: #F5F5F5; /* Off-white for high contrast text */
+  
+  --primary: #FF2A85; /* Bright edgy pink from the shop sign */
+  --primary-foreground: #FFFFFF;
+  
+  --secondary: #1A1A1A; /* Dark grey for secondary backgrounds */
+  --secondary-foreground: #F5F5F5;
+  
+  --accent: #FF2A85; /* Bright pink accent */
+  --accent-foreground: #FFFFFF;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
